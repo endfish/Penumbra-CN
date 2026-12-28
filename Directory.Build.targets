@@ -1,0 +1,32 @@
+<Project>
+  <PropertyGroup>
+    <CnRoot>$(MSBuildThisFileDirectory)Cn/</CnRoot>
+    <CnCatalog>$(CnRoot)zh-CN/$(MSBuildProjectName).json</CnCatalog>
+    <CnTranslate Condition="'$(MSBuildProjectName)'=='Penumbra' or '$(MSBuildProjectName)'=='Penumbra.GameData' or '$(MSBuildProjectName)'=='Luna'">true</CnTranslate>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(CnTranslate)'=='true'">
+    <ProjectReference Include="$(CnRoot)Localizer/Localizer.csproj" ReferenceOutputAssembly="false" Private="false" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- Work on copies. Never patch the pinned submodules or the upstream working files in place. -->
+  <Target Name="PrepareSimplifiedChinese" BeforeTargets="CoreCompile" Condition="'$(CnTranslate)'=='true'">
+    <PropertyGroup>
+      <CnOutput>$(IntermediateOutputPath)cn</CnOutput>
+    </PropertyGroup>
+    <MakeDir Directories="$(CnOutput)" />
+    <WriteLinesToFile File="$(CnOutput)/sources.txt" Lines="@(Compile->'%(FullPath)')" Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <Exec Command="dotnet &quot;$(CnRoot)Localizer/bin/$(Configuration)/Localizer.dll&quot; &quot;$(CnCatalog)&quot; &quot;$(CnOutput)&quot;" />
+    <ReadLinesFromFile File="$(CnOutput)/original.txt">
+      <Output TaskParameter="Lines" ItemName="CnOriginal" />
+    </ReadLinesFromFile>
+    <ReadLinesFromFile File="$(CnOutput)/translated.txt">
+      <Output TaskParameter="Lines" ItemName="CnTranslated" />
+    </ReadLinesFromFile>
+    <ItemGroup>
+      <Compile Remove="@(CnOriginal)" MatchOnMetadata="FullPath" MatchOnMetadataOptions="PathLike" />
+      <Compile Include="@(CnTranslated)" />
+      <FileWrites Include="@(CnTranslated)" />
+    </ItemGroup>
+  </Target>
+</Project>

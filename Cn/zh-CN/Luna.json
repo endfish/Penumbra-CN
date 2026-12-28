@@ -1,0 +1,518 @@
+{
+  "Luna/ImSharp/ImSharp/Extended/Classes/Combo/FilterComboBase.cs": [
+    ["\"Filter...\"u8", "\"筛选…\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Filters/FlagFilterBase.cs": [
+    ["\"Middle-click to clear filters.\\n\"u8", "\"单击鼠标中键清除筛选。\\n\"u8", 1],
+    ["\"Right-click to turn all other filters off (when this is on) or on (when this is off).\"u8", "\"右键单击已选项可关闭其余选项，右键单击未选项可开启其余选项。\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Filters/TextFilterBase.cs": [
+    ["\"Middle-click to clear filters.\\n\"u8", "\"单击鼠标中键清除筛选。\\n\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Filters/TokenizedFilterBase.cs": [
+    ["\"\\nMiddle-click to clear filters.\"u8", "\"\\n单击鼠标中键清除筛选。\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Filters/TriStateFlagFilterBase.cs": [
+    ["\"Middle-click to clear filters.\\n\"u8", "\"单击鼠标中键清除筛选。\\n\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Filters/Utf8Filter.cs": [
+    ["\"Middle-click to clear filters.\\n\"u8", "\"单击鼠标中键清除筛选。\\n\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Filters/YesNoFilter.cs": [
+    ["\"Enabled\"u8", "\"已启用\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Table/Columns/YesNoColumn.cs": [
+    ["\"Enabled\"u8", "\"已启用\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Classes/Table/TableCache.cs": [
+    ["\"Loading\"u8", "\"加载中\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/CopyOnClick.cs": [
+    ["\"Click to copy to clipboard.\"u8", "\"点击复制到剪贴板。\"u8", 2]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/LogarithmicInput.cs": [
+    ["\"Set the value to zero.\"u8", "\"设为零。\"u8", 2],
+    ["\"Half the current value.\"u8", "\"将当前值减半。\"u8", 1],
+    ["\"Set the value to one.\"u8", "\"设为 1。\"u8", 1],
+    ["\"Double the current value.\"u8", "\"将当前值翻倍。\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Extended/Text.cs": [
+    ["\"Understood\"u8", "\"知道了\"u8", 2]
+  ],
+  "Luna/ImSharp/ImSharp/ImNodes/Utility/Tester.cs": [
+    ["\"A -- Add node\"u8", "\"A——添加节点\"u8", 1],
+    ["\"node\"u8", "\"节点\"u8", 1],
+    ["\"input\"u8", "\"输入\"u8", 1],
+    ["\"Disable Input\"u8", "\"禁用输入功能\"u8", 1],
+    ["\"output\"u8", "\"输出\"u8", 2, 1]
+  ],
+  "Luna/ImSharp/ImSharp/ImSharp/Slider.cs": [
+    ["\"%.0f deg\"u8", "\"%.0f 度\"u8", 1]
+  ],
+  "Luna/ImSharp/ImSharp/Services/ImSharpDebug.cs": [
+    ["\"Expand\"u8", "\"展开\"u8", 2]
+  ],
+  "Luna/Luna/Colors/ColorCombos.cs": [
+    ["\"Choose a reference to another color type.\"u8", "\"选择一个参考颜色，用于表示另一种颜色类型。\"u8", 1],
+    ["\"Constant Color\"", "\"恒定颜色\"", 1],
+    ["$\"There is no available reference to {TColorData.Parent} colors that would not cause a cyclic dependency.\"", "$\"目前没有关于 `{TColorData.Parent}` 颜色的描述表明它们不会导致循环依赖的问题。\"", 1],
+    ["$\"Choose a reference to another {TColorData.Parent} color.\"", "$\"请选择一个参考颜色，该颜色应为{TColorData.Parent}颜色。\"", 1],
+    ["\"Selecting this option would cause a cyclic dependency.\"u8", "\"选择此选项会导致循环依赖关系的出现。\"u8", 1]
+  ],
+  "Luna/Luna/Colors/ColorData.cs": [
+    ["\"Unknown Color\"u8", "\"未知颜色\"u8", 1],
+    ["\"This color is not known.\"u8", "\"无法识别此颜色。\"u8", 1]
+  ],
+  "Luna/Luna/Colors/ColorSettingsDrawer.cs": [
+    ["\"Copy to Clipboard\"u8", "\"复制到剪贴板\"u8", 1],
+    ["\"Reset All to Default\"u8", "\"全部重置为默认值\"u8", 1],
+    ["\"Reset all color values to their default colors.\"u8", "\"重置所有颜色值为默认值。\"u8", 1],
+    ["\"reset\"u8", "\"重置\"u8", 1],
+    ["\"General\"u8", "\"通用\"u8", 1],
+    ["\"Default\"u8", "\"默认\"u8", 1],
+    ["$\"(Custom Reference to {setValue.ToStringU8<TColorId>(TColorData.Parent)})\"", "$\"(自定义引用为 {setValue.ToStringU8<TColorId>(TColorData.Parent)})\"", 1],
+    ["$\"(Default Reference to {data.Default.ToStringU8<TColorId>(TColorData.Parent)})\"", "$\"(默认引用为 {data.Default.ToStringU8<TColorId>(TColorData.Parent)})\"", 1],
+    ["$\"Reset this color to {colorData.Default.ConstantValue}.\"", "$\"重置此颜色为 {colorData.Default.ConstantValue}。\"", 1],
+    ["$\"Reset this color to a reference to {TColorData.Parent} color <{parent.Label}> (currently {parentValue}).\"", "$\"重置此颜色为 {TColorData.Parent} 颜色 <{parent.Label}> (当前为 {parentValue})。\"", 1],
+    ["$\"Reset this color to a reference to ImGui color <{Im.Color.GetNameOwned(colorData.Default.ImGuiValue)}> (currently {cache[colorData.Default.ImGuiValue]}).\"", "$\"重置此颜色为 ImGui 颜色 <{Im.Color.GetNameOwned(colorData.Default.ImGuiValue)}> (当前为 {cache[colorData.Default.ImGuiValue]})。\"", 1],
+    ["$\"Reset this color to a reference to Dalamud color <{colorData.Default.DalamudValue.StringU8}> (currently {cache[colorData.Default.DalamudValue]}).\"", "$\"重置此颜色为 Dalamud 颜色 <{colorData.Default.DalamudValue.StringU8}> (当前为 {cache[colorData.Default.DalamudValue]})。\"", 1],
+    ["\"Import From Clipboard (Ignore Defaults)\"u8", "\"从剪贴板导入 (忽略默认值)\"u8", 1],
+    ["\"Try to import exported color values from your clipboard, but do not reset any values you have already set if the import contains their default values.\"u8", "\"尝试从剪贴板导入导出的颜色值，若导入项为默认值，则不覆盖已修改的数值。\"u8", 1],
+    ["\"import\"u8", "\"导入\"u8", 2],
+    ["\"Import From Clipboard (Write Defaults)\"u8", "\"从剪贴板导入 (覆盖所有)\"u8", 1],
+    ["\"Try to import exported color values from your clipboard, overwriting everything.\"u8", "\"尝试从剪贴板导入颜色值，覆盖所有已设置的值。\"u8", 1],
+    ["\"Unable to parse color dictionary from clipboard.\"", "\"无法从剪贴板解析颜色字典。\"", 1],
+    ["\"Failed to import color dictionary\"", "\"导入颜色字典失败\"", 1],
+    ["\"Choose a reference to an ImGui color.\"u8", "\"选择一个 ImGui 颜色引用。\"u8", 1],
+    ["\"Choose a reference to an ImNodes color.\"u8", "\"选择一个 ImNodes 颜色引用。\"u8", 1],
+    ["\"Choose a reference to a Dalamud color.\"u8", "\"选择一个 Dalamud 颜色引用。\"u8", 1],
+    ["\"Choose a reference to a Luna color.\"u8", "\"选择一个 Luna 颜色引用。\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.AndNode.cs": [
+    ["\"And\"u8", "\"与\"u8", 1],
+    ["\"Turn this entire And-Condition into an Or-Condition while keeping its input. This may merge it with its parent Or-Condition.\"u8", "\"将整个「与」条件转为「或」条件，并保留其输入。这可能会与其父级「或」条件合并。\"u8", 1],
+    ["\"flip\"u8", "\"切换\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.ConnectorNode.cs": [
+    ["\"Add a new condition to this condition group.\"u8", "\"向此条件组添加新条件。\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.ConstantNode.cs": [
+    ["\"True\"u8", "\"是\"u8", 1],
+    ["\"False\"u8", "\"否\"u8", 1],
+    ["\"Flip this constant condition.\"u8", "\"翻转此恒定条件。\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.CustomNode.cs": [
+    ["\"Replace this with an And-condition of this with a new condition. This may be reduced for simplicity.\"u8", "\"将此条件与一个新条件组成「与」条件。可能会被简化合并。\"u8", 1],
+    ["\"Replace this with an Or-condition of this with a new condition. This may be reduced for simplicity.\"u8", "\"将此条件与一个新条件组成「或」条件。可能会被简化合并。\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.Node.cs": [
+    ["\"Delete this condition and everything connected to its input.\"u8", "\"删除此条件及其输入端连接的全部内容。\"u8", 1],
+    ["\"delete\"u8", "\"删除\"u8", 1],
+    ["\"Negate this condition by making it the child of a Not-condition.\"u8", "\"对此条件取反（将其放入「非」条件下）。\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.NotNode.cs": [
+    ["\"Not\"u8", "\"非\"u8", 1],
+    ["\"Remove the negation from this child's condition.\"u8", "\"移除此子条件上的取反。\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.OrNode.cs": [
+    ["\"Or\"u8", "\"或\"u8", 1],
+    ["\"Turn this entire Or-Condition into an And-Condition while keeping its input. This may merge it with its parent Or-Condition.\"u8", "\"将整个「或」条件转为「与」条件，并保留其输入。这可能会与其父级「与」条件合并。\"u8", 1],
+    ["\"flip\"u8", "\"切换\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.RootNode.cs": [
+    ["\"Condition\"u8", "\"条件\"u8", 1],
+    ["\"Delete the entire condition for this object.\"u8", "\"删除此对象的全部条件。\"u8", 1],
+    ["\"delete\"u8", "\"删除\"u8", 1]
+  ],
+  "Luna/Luna/Conditions/Drawing/ConditionDrawerCache.cs": [
+    ["\"Set a condition for this object.\"u8", "\"为此对象设置条件。\"u8", 1],
+    ["\"False\"u8", "\"否\"u8", 1]
+  ],
+  "Luna/Luna/Diagnostics/Base64Tester.cs": [
+    ["\"Import\"u8", "\"导入\"u8", 1],
+    ["$\"Version: {cache.Version}\"", "$\"版本：{cache.Version}\"", 1]
+  ],
+  "Luna/Luna/Diagnostics/StartTimeTracker.cs": [
+    ["\"Filter...\"u8", "\"筛选…\"u8", 1],
+    ["\"Name\"u8", "\"名称\"u8", 1],
+    ["\"Time\"u8", "\"时间\"u8", 1],
+    ["\"Start\"u8", "\"开始\"u8", 1],
+    ["\"End\"u8", "\"结束\"u8", 1],
+    ["\"Thread\"u8", "\"线程\"u8", 1]
+  ],
+  "Luna/Luna/DirectX/Core/LunaShaders.Uniforms.cs": [
+    ["\"Destination Out\"", "\"目的地出口\"", 1],
+    ["\"Normal\"", "\"正常\"", 1],
+    ["\"Multiply\"", "\"正片叠底\"", 1],
+    ["\"Overlay\"", "\"叠加\"", 1],
+    ["\"Linear Interpolation\"", "\"线性插值\"", 1],
+    ["\"Add\"", "\"添加\"", 1],
+    ["\"Subtract\"", "\"减去\"", 1],
+    ["\"Difference\"", "\"差值\"", 1],
+    ["\"Divide\"", "\"划分\"", 1],
+    ["\"Darken Only\"", "\"仅变暗\"", 1],
+    ["\"Lighten Only\"", "\"仅变亮\"", 1],
+    ["\"Screen\"", "\"滤色\"", 1],
+    ["\"Color Dodge\"", "\"颜色遮罩\"", 1],
+    ["\"Color Burn\"", "\"色彩消褪\"", 1],
+    ["\"Simple\"", "\"简单\"", 1],
+    ["\"Symbol Filter\"", "\"符号过滤器\"", 1]
+  ],
+  "Luna/Luna/DirectX/ImageProcessing/LunaEffects.cs": [
+    ["\"Bilinear\"", "\"双线性\"", 1],
+    ["\"Nearest-neighbor\"", "\"最近邻\"", 1],
+    ["\"Symbol Filter\"", "\"符号过滤器\"", 1]
+  ],
+  "Luna/Luna/ErrorWindow.cs": [
+    ["$\"Error initializing {_name}. Further information can be found in /xllog.\"", "$\"初始化{_name}时发生错误。更多详细信息请查看/log中的日志记录。\"", 2],
+    ["\"No ImSharp context setup.\"", "\"没有进行ImSharp上下文设置。\"", 1],
+    ["\"Checking for Updates...\"u8", "\"正在检查更新内容……\"u8", 1],
+    ["\"Failed to check for updates.\"u8", "\"检查更新失败。\"u8", 1],
+    ["\"No new versions found.\"u8", "\"未找到任何新的版本。\"u8", 1],
+    ["$\"A new version v{update.Version} is available{(update.IsTesting ? \" on testing.\" : \".\")}\"", "$\"可用更新 v{update.Version}{(update.IsTesting ? \"（测试版）\" : \".\")}\"", 1],
+    ["\"Debug Utilities\"u8", "\"调试工具\"u8", 1]
+  ],
+  "Luna/Luna/Files/Backup.cs": [
+    ["$\"The configuration file {fileName} was corrupted, trying to automatically restore from backup.\\n\"", "$\"配置文件 {fileName}已损坏，正在尝试从备份中自动恢复配置。\\n\"", 1],
+    ["$\"\\nBackup from {existingBackup.CreationTime} did not contain the file {fileName}\"", "$\"\\n{existingBackup.CreationTime} 的备份中没有文件 {fileName}。\"", 1],
+    ["$\"\\nBackup from {existingBackup.CreationTime} successfully loaded {fileName}.\"", "$\"\\n已从 {existingBackup.CreationTime} 的备份中加载 {fileName}。\"", 1],
+    ["$\"\\nBackup from {existingBackup.CreationTime} could not successfully load the file {fileName}: {ex.Message}\"", "$\"\\n无法从 {existingBackup.CreationTime} 的备份中加载文件 {fileName}。错误信息为 {ex.Message}\"", 1]
+  ],
+  "Luna/Luna/Files/ConfigurationFile.cs": [
+    ["$\"Error reading {logName}, reverting to default.\"", "$\"读取{logName}时发生错误，正在回退到默认设置。\"", 1],
+    ["$\"Error reading {logName}\"", "$\"读取{logName}时发生错误。\"", 1]
+  ],
+  "Luna/Luna/Files/IJsonParsable.cs": [
+    ["\"Recovered valid JSON from \"", "\"已恢复有效的 JSON 数据，来源为 \"", 1],
+    ["\" using \"", "\"，采用的修复方式为 \"", 1]
+  ],
+  "Luna/Luna/Files/JsonRecoveryFlags.cs": [
+    ["\"correction of raw string characters\"", "\"修正原始字符串字符\"", 1],
+    ["\"correction of wrongly escaped clauses\"", "\"修正错误转义\"", 1],
+    ["\"stripped leading pluses\"", "\"移除开头的加号\"", 1],
+    ["\"stripped leading zeroes\"", "\"移除开头的零\"", 1],
+    ["\"added missing numbers\"", "\"补齐缺少的数字\"", 1],
+    ["\"fixed casing of keywords\"", "\"修正关键字大小写\"", 1],
+    ["\"extended end of data\"", "\"补齐数据末尾\"", 1],
+    ["\"added null values where missing\"", "\"在缺值处填入 null\"", 1],
+    ["\"inserted missing syntax\"", "\"补全语法\"", 1],
+    ["\"closed open blocks\"", "\"闭合未结束的代码块\"", 1]
+  ],
+  "Luna/Luna/Filesystem/BaseFileSystem.cs": [
+    ["$\"Could not add folder {folder.Name} to {parent.FullPath}: Child of that name already exists, but is not a folder.\"", "$\"无法将文件夹 {folder.Name} 添加到 {parent.FullPath}。已有同名项目，且该项目不是文件夹。\"", 1],
+    ["$\"Could not create new folder for {path}: {folder.FullPath} already contains an object with a required name.\"", "$\"无法为 {path} 新建文件夹。{folder.FullPath} 中已有同名项目。\"", 1],
+    ["$\"Could not create all new folders for {path}: {folder.FullPath} already contains an object with a required name.\"", "$\"无法为 {path} 创建所有文件夹。{folder.FullPath} 中已有同名项目。\"", 1],
+    ["$\"Could not change path of {node.FullPath} to an empty path.\"", "$\"无法将 {node.FullPath} 的路径改为空路径。\"", 2],
+    ["$\"Could not move {oldPath} to {newPath}: An object of name {fileName} already exists.\"", "$\"无法将 {oldPath} 移至 {newPath}。已存在名为 {fileName} 的项目。\"", 1],
+    ["$\"Could not create {newPath} for {oldPath}: A pre-existing folder contained an object of the same name as a required folder.\"", "$\"无法创建 {newPath}（目标为 {oldPath}）。已有项目与所需的文件夹同名。\"", 2],
+    ["\"Can not rename root directory.\"", "\"无法重命名根目录。\"", 2],
+    ["$\"Could not rename {node.Name} to {newName}: Child of that name already exists in {node.Parent!.FullPath}.\"", "$\"无法将 {node.Name} 重命名为 {newName}。{node.Parent!.FullPath} 中已有同名项目。\"", 1],
+    ["\"Can not delete root directory.\"", "\"无法删除根目录。\"", 1],
+    ["\"Can not move root directory.\"", "\"无法移动根目录。\"", 1],
+    ["$\"Can not move {node.FullPath} into {newParent.FullPath} since folders can not contain themselves.\"", "$\"无法将 {node.FullPath} 移至 {newParent.FullPath}。文件夹不能包含自身。\"", 1],
+    ["$\"Can not move {node.Name} into {newParent.FullPath} because {newParent.Children[newIdx].FullPath} already exists.\"", "$\"无法将 {node.Name} 移至 {newParent.FullPath}，因为 {newParent.Children[newIdx].FullPath} 已存在。\"", 1],
+    ["$\"Can not merge root directory into {to.FullPath}.\"", "$\"无法将根目录合并到 {to.FullPath}。\"", 1],
+    ["$\"Could not merge {from.FullPath} into {to.FullPath} because all children already existed in the target.\"", "$\"无法将 {from.FullPath} 合并到 {to.FullPath}。目标位置已包含所有子项。\"", 1]
+  ],
+  "Luna/Luna/Filesystem/SortMode.cs": [
+    ["\"Folders First\"u8", "\"分类优先\"u8", 1],
+    ["\"In each folder, sort all subfolders lexicographically, then sort all data nodes lexicographically.\"u8", "\"每个分类内先显示子分类，再显示其余项目，两者均按名称升序排列。\"u8", 1],
+    ["\"Lexicographical\"u8", "\"按名称升序\"u8", 1],
+    ["\"In each folder, sort all children lexicographically.\"u8", "\"每个分类内的所有项目均按名称升序排列。\"u8", 1],
+    ["\"Folders First (Inverted)\"u8", "\"分类优先（降序）\"u8", 1],
+    ["\"In each folder, sort all subfolders in inverse lexicographical order, then sort all leaves in inverse lexicographical order.\"u8", "\"每个分类内先显示子分类，再显示其余项目，两者均按名称降序排列。\"u8", 1],
+    ["\"Lexicographical (Inverted)\"u8", "\"按名称降序\"u8", 1],
+    ["\"In each folder, sort all children in inverse lexicographical order.\"u8", "\"每个分类内的所有项目均按名称降序排列。\"u8", 1],
+    ["\"Folders Last\"u8", "\"分类置后\"u8", 1],
+    ["\"In each folder, sort all leaves lexicographically, then sort all subfolders lexicographically.\"u8", "\"每个分类内先显示普通项目，再显示子分类，两者均按名称升序排列。\"u8", 1],
+    ["\"Folders Last (Inverted)\"u8", "\"分类置后（降序）\"u8", 1],
+    ["\"In each folder, sort all leaves in inverse lexicographical order, then sort all subfolders in inverse lexicographical order.\"u8", "\"每个分类内先显示普通项目，再显示子分类，两者均按名称降序排列。\"u8", 1],
+    ["\"Internal Order\"u8", "\"按创建顺序\"u8", 1],
+    ["\"In each folder, sort all children in order of their identifiers (i.e. in order of their creation in the filesystem).\"u8", "\"每个分类内按项目标识符升序排列，即先创建的排在前面。\"u8", 1],
+    ["\"Internal Order (Inverted)\"u8", "\"按创建顺序（倒序）\"u8", 1],
+    ["\"In each folder, sort all children in inverse order of their identifiers (i.e. in inverse order of their creation in the filesystem).\"u8", "\"每个分类内按项目标识符降序排列，即后创建的排在前面。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/CollapseAllButton.cs": [
+    ["\"Collapse All Folders\"u8", "\"收起所有分类\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/CollapseDescendantsButton.cs": [
+    ["\"Collapse All Descendants\"u8", "\"收起所有子分类\"u8", 1],
+    ["\"Successively collapse all folders that descend from this folder, including itself.\"u8", "\"收起此分类及其下的所有子分类。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/CreateFolderButton.cs": [
+    ["\"Create a new, empty folder. Can contain '/' to create a directory structure.\"u8", "\"新建空分类。可用“/”一次创建多级分类。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/CreateSeparatorButton.cs": [
+    ["\"Create a new separator line. Can contain '/' to create a directory structure. The name will only be used for sorting.\"u8", "\"新建一个分隔符。可以包含 '/' 创建目录结构。名称仅用于排序。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/CreateSubFolderButton.cs": [
+    ["\"Create Subfolder here\"u8", "\"在此新建子分类\"u8", 1],
+    ["\"Create a new empty folder that is a subfolder of this one. Can contain '/' to create multiple nested subfolders.\"u8", "\"在此新建空的子分类。可用“/”一次创建多级子分类。\"u8", 1],
+    ["\"Enter Subfolder Name...\"u8", "\"输入子分类名称…\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/DissolveFolderButton.cs": [
+    ["\"Dissolve Folder\"u8", "\"解散分类\"u8", 1],
+    ["\"Remove this folder and move all its children to its parent-folder, if possible.\"u8", "\"移除此分类，并尽可能将其中的所有项目移至上一级。\"u8", 1],
+    ["$\"\\nHold {LunaStyle.Modifier.Destructive} while clicking to dissolve.\"", "$\"\\n按住 {LunaStyle.Modifier.Destructive} 并单击以解散分类。\"", 2, 0],
+    ["$\"\\nHold {LunaStyle.Modifier.Destructive} while clicking to dissolve.\"", "$\"\\n按住 {LunaStyle.Modifier.Destructive} 并单击以解散所有子分类。\"", 2, 1],
+    ["\"Dissolve All Descendant Folders\"u8", "\"解散所有子分类\"u8", 1],
+    ["\"Remove all descendant folders of this folder and move their flattened children into this folder, if possible.\"u8", "\"移除此分类下的所有子分类，并尽可能将其中的项目全部移入当前分类。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/ExpandAllButton.cs": [
+    ["\"Expand All Folders\"u8", "\"展开所有分类\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/ExpandDescendantsButton.cs": [
+    ["\"Expand All Descendants\"u8", "\"展开所有子分类\"u8", 1],
+    ["\"Successively expand all folders that descend from this folder, including itself.\"u8", "\"展开此分类及其下的所有子分类。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/FolderAsSeparatorCheckbox.cs": [
+    ["\"Draw Folder as Separator\"u8", "\"显示为分隔符\"u8", 1],
+    ["\"When this is enabled, a folder will instead be displayed as a separator line using the expanded color. It will always be expanded and all its children will be shown under the separator but not indented.\"u8", "\"启用后，分类将显示为分隔符，使用展开颜色。它将始终展开，所有子项将显示在分隔符下，但不缩进。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/FolderColorEdits.cs": [
+    ["\"Color Edits\"u8", "\"颜色编辑\"u8", 1],
+    ["\"Use the custom color configured here.\"u8", "\"使用此处配置的自定义颜色。\"u8", 3],
+    ["\"Use the globally set color for collapsed folders.\"u8", "\"使用全局设置的分类颜色。\"u8", 2],
+    ["\"Expanded Folder Color\"u8", "\"展开分类颜色\"u8", 1],
+    ["\"Collapsed Folder Color\"u8", "\"收起分类颜色\"u8", 1],
+    ["\"Use the globally set color for folder lines.\"u8", "\"使用全局设置的分类线颜色。\"u8", 1],
+    ["\"Folder Line Color\"u8", "\"分类线颜色\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/LockFolderButton.cs": [
+    ["\"Unlock Folder\"u8", "\"解锁分类\"u8", 1],
+    ["\"Lock Folder\"u8", "\"锁定分类\"u8", 1],
+    ["\"Locking an item prevents this item from being dragged to other positions. It does not prevent any other manipulations of the item.\"u8", "\"锁定后无法通过拖动更改此项目的位置。其他操作不受影响。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/LockNodeButton.cs": [
+    ["\"Locking an item prevents this item from being dragged to other positions. It does not prevent any other manipulations of the item.\"u8", "\"锁定后无法通过拖动更改此项目的位置。其他操作不受影响。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/MoveSelectionButton.cs": [
+    ["\"Move Selection Here\"u8", "\"将选中项移动到此处\"u8", 1],
+    ["\"Move your current selection into this folder if possible. Ancestors of this folder are ignored.\"u8", "\"将选中项移入此分类。选中的上级分类将被忽略。\"u8", 1],
+    ["$\"\\nHold {LunaStyle.Modifier.Misclick} while clicking to dissolve.\"", "$\"\\n按住 {LunaStyle.Modifier.Misclick} 点击以移动。\"", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/RenameFolderInput.cs": [
+    ["\"Rename Folder (Display Only):\"u8", "\"重命名分类（仅影响显示）\"u8", 1],
+    ["\"Display Name...\"u8", "\"显示名称…\"u8", 1],
+    ["\"Enter a display name for this folder here. The folder will be sorted according to its path, but display this text as its name.\\n\"u8", "\"输入分类的显示名称。分类仍按路径排序，界面上将显示这里填写的名称。\\n\"u8", 1],
+    ["\"An empty display name means it uses the path as its name.\\n\\n\"u8", "\"显示名称留空时使用路径作为名称。\\n\\n\"u8", 1],
+    ["\"Keep in mind that display names do not have to be unique and paths need to be used for referencing a folder.\"u8", "\"显示名称可以重复。分类由路径区分。\"u8", 1],
+    ["\"Move Folder:\"u8", "\"移动分类\"u8", 1],
+    ["\"Enter a full path here to move or rename the folder. Creates all required parent directories, if possible.\"u8", "\"输入完整路径以移动或重命名分类。缺少的上级分类将尽可能自动创建。\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/SeparatorColorEdit.cs": [
+    ["\"Color Edits\"u8", "\"颜色编辑\"u8", 1],
+    ["\"Use the custom color configured here.\"u8", "\"使用此处配置的自定义颜色。\"u8", 1],
+    ["\"Use the globally set color for the folder line.\"u8", "\"使用全局设置的分类颜色。\"u8", 1],
+    ["\"Separator Color\"u8", "\"分隔符颜色\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/SeparatorDeleteButton.cs": [
+    ["\"Delete Separator\"u8", "\"删除分隔符\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/SeparatorPathEdit.cs": [
+    ["\"Path Edit\"u8", "\"路径编辑\"u8", 1],
+    ["\"Sort Order Path\"u8", "\"排序路径\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/SeparatorSortAsFolderButton.cs": [
+    ["\"Sort As a Data Entry\"u8", "\"按数据项排序\"u8", 1],
+    ["\"Sort As a Folder\"u8", "\"按分类排序\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/SeparatorTimestampEdit.cs": [
+    ["\"Timestamp Edit\"u8", "\"时间戳编辑\"u8", 1],
+    ["\"Sort Order Time\"u8", "\"排序时间\"u8", 2]
+  ],
+  "Luna/Luna/Filesystem/Ui/Buttons/SortModeSelector.cs": [
+    ["\"Sort Mode\"u8", "\"排序模式\"u8", 1],
+    ["\"Individual Folder Sorting\"u8", "\"单个分类排序\"u8", 1],
+    ["\"Global Sort Mode\"u8", "\"全局排序模式\"u8", 1],
+    ["\"Global Sorting:\"u8", "\"全球排序：\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/FileSystemDrawer.cs": [
+    ["\"Edit Folder\"u8", "\"编辑分类\"u8", 1],
+    ["\"Filter...\"u8", "\"筛选…\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/IFileSystemNodeCache.cs": [
+    ["$\"Could not move\\n\\t{drag.Name}\\nto\\n\\t{newParent.Name}\\nbecause a node with that name already exists.\"", "$\"无法将\\n\\t{drag.Name}\\n移动到\\n\\t{newParent.Name}\\n，因为该名称的节点已经存在。\"", 1],
+    ["\"Failed to move filesystem node due to existing node of same name.\"", "\"由于已存在同名的文件系统节点，无法移动该节点。\"", 1],
+    ["$\"Moving {cache.DraggedNodes.First().FullPath}...\"", "$\"正在迁移 {cache.DraggedNodes.First().FullPath}……\"", 1],
+    ["\"Moving ...\"u8", "\"移动……\"u8", 1]
+  ],
+  "Luna/Luna/Filesystem/Ui/SortModeCombo.cs": [
+    ["\"Use Global Sorting\"u8", "\"使用全局排序\"u8", 2],
+    ["\"Control + Right-Click to remove individual sort mode and use global sorting.\"", "\"Ctrl + 右键点击以移除单个排序模式并使用全局排序。\"", 1],
+    ["\"Use the sort mode defined for the entire file system and no custom sort mode for this folder.\"u8", "\"使用整个文件系统的排序模式，不为此分类应用自定义排序模式。\"u8", 1]
+  ],
+  "Luna/Luna/Keyboard/KeyboardManager.cs": [
+    ["\"Press Ctrl + V\"u8", "\"按Ctrl + V键进行复制操作。\"u8", 1],
+    ["$\"Pressed {_debugCount} times.\"", "$\"已按下 {_debugCount}次。\"", 1],
+    ["\"Capture Text Input\"u8", "\"捕获文本输入\"u8", 1],
+    ["\"Capture Keyboard\"u8", "\"捕获键盘输入\"u8", 1],
+    ["\"Pressed\"u8", "\"已按下\"u8", 1],
+    ["\"No Input\"u8", "\"无输入\"u8", 1],
+    ["\"Modifiers Active\"u8", "\"修饰键已按下\"u8", 1],
+    ["\"Modifiers Inactive\"u8", "\"修饰键未按下\"u8", 1],
+    ["\"Full Keystate\"u8", "\"完整密钥状态\"u8", 1],
+    ["\"Fancy Name\"u8", "\"fancy名称\"u8", 1],
+    ["\"Game State\"u8", "\"游戏状态\"u8", 1],
+    ["\"ImGui State\"u8", "\"ImGui状态\"u8", 1],
+    ["\"Active\"u8", "\"活动中\"u8", 2],
+    ["\"Inactive\"u8", "\"未启用\"u8", 2]
+  ],
+  "Luna/Luna/LunaStyle.cs": [
+    ["\"Click to copy to clipboard.\"u8", "\"点击复制到剪贴板。\"u8", 1]
+  ],
+  "Luna/Luna/Messaging/MessageService.cs": [
+    ["\"Time\"u8", "\"时间\"u8", 1],
+    ["\"Message\"u8", "\"消息\"u8", 1],
+    ["\"Remove this from the list.\"u8", "\"将该项从列表中移除。\"u8", 1]
+  ],
+  "Luna/Luna/PluginLoader/PluginLoadSource.cs": [
+    ["\" (Testing)\"", "\"（测试）\"", 1],
+    ["\" (Dev)\"", "\"（开发版）\"", 1]
+  ],
+  "Luna/Luna/Services/DelayedReferenceLoader.cs": [
+    ["$\"Could not find the object corresponding to the identifier {data} for {parent}.\"", "$\"未能找到与标识符 {data}对应的对象，对于 {parent} 而言。\"", 1],
+    ["$\"Could not add the child {child} to {parent}: {error}\"", "$\"无法将孩子 {child} 添加到 {parent} 中：{error}\"", 1]
+  ],
+  "Luna/Luna/Services/DragDropManager.cs": [
+    ["\"Drag & Drop Manager Version\"u8", "\"拖放管理器 版本\"u8", 1],
+    ["\"Original Creator\"u8", "\"原创者\"u8", 1],
+    ["\"Subscribed\"u8", "\"已订阅\"u8", 1],
+    ["\"Unsubscribe\"u8", "\"取消订阅\"u8", 1],
+    ["\"Resubscribe\"u8", "\"重新订阅\"u8", 1],
+    ["\"Last Drawn Frame\"u8", "\"最后绘制的框架\"u8", 1],
+    ["$\"{_sources.Count} Sources\"", "$\"{_sources.Count}来源\"", 1],
+    ["$\"{_sources.Count} Targets\"", "$\"{_sources.Count}目标\"", 1]
+  ],
+  "Luna/Luna/Services/DynamisIpc.cs": [
+    ["\"Available\"u8", "\"可用\"u8", 1],
+    ["\"Version\"u8", "\"版本\"u8", 1],
+    ["\"Features\"u8", "\"面部特征\"u8", 1],
+    ["\"Detach\"u8", "\"断开\"u8", 1],
+    ["\"Try##Detach\"u8", "\"尝试##Detach\"u8", 1],
+    ["\"Reattach\"u8", "\"重新连接\"u8", 1],
+    ["\"Try##Reattach\"u8", "\"尝试##Reattach\"u8", 1],
+    ["\"Error\"u8", "\"错误\"u8", 1],
+    ["\"Attach\"u8", "\"连接\"u8", 1],
+    ["\"Try##Attach\"u8", "\"尝试##Attach\"u8", 1],
+    ["\"Click to copy to clipboard.\"u8", "\"点击复制到剪贴板。\"u8", 1]
+  ],
+  "Luna/Luna/Services/ImSharpDalamudContext.cs": [
+    ["\"Library Version\"u8", "\"图书馆版本\"u8", 1],
+    ["\"Tag\"u8", "\"标签\"u8", 1],
+    ["\"ImSharp Context\"u8", "\"ImSharp上下文\"u8", 1],
+    ["\"Version\"u8", "\"版本\"u8", 1],
+    ["\"Text Buffer\"u8", "\"文本缓冲区\"u8", 1],
+    ["\"Text Buffer Size\"u8", "\"文本缓冲区大小\"u8", 1],
+    ["\"Label Buffer\"u8", "\"标签缓冲区\"u8", 1],
+    ["\"Label Buffer Size\"u8", "\"标签缓冲区大小\"u8", 1],
+    ["\"Hint Buffer\"u8", "\"提示缓冲区\"u8", 1],
+    ["\"Hint Buffer Size\"u8", "\"提示缓冲区大小\"u8", 1],
+    ["\"Input Buffer\"u8", "\"输入缓冲区\"u8", 1],
+    ["\"Input Buffer Size\"u8", "\"输入缓冲区大小\"u8", 1],
+    ["\"ImGui Context\"u8", "\"ImGui上下文\"u8", 1],
+    ["\"Teared down ImSharp context at 0x{Context:X}.\"", "\"在地址0x{Context:X}处，ImSharp的上下文描述出现了错误。\"", 1]
+  ],
+  "Luna/Luna/Services/PredefinedTagManager.cs": [
+    ["\"Non-string tag found, ignoring.\"", "\"发现了一个非字符串标签，将其忽略即可。\"", 1],
+    ["\"Failed to read string tag, ignoring.\"", "\"无法读取字符串标签，将忽略该字符串。\"", 1],
+    ["$\"Duplicate tag {text} found in predefined tags, ignoring.\"", "$\"在预定义的标签中发现了重复的标签 {text}，将忽略该重复标签。\"", 1],
+    ["\"Add Predefined Tags...\"u8", "\"添加预定义标签...\"u8", 1],
+    ["\"Predefined Tags\"u8", "\"预定义标签\"u8", 3],
+    ["$\"Add this tag to {missing} {ObjectName}s.{(inModData > 0 ? $\" {inModData} {ObjectName}s contain it in their {GlobalTagName}s and are untouched.\" : string.Empty)}\"", "$\"给 {missing} 个{ObjectName}添加此标签。{(inModData > 0 ? $\"另有 {inModData} 个{ObjectName}的{GlobalTagName}已包含此标签，将保持原样。\" : string.Empty)}\"", 1],
+    ["$\"Remove this tag from {alreadyContained} {ObjectName}s.{(inModData > 0 ? $\" {inModData} {ObjectName}s contain it in their {GlobalTagName}s and are untouched.\" : string.Empty)}\"", "$\"从 {alreadyContained} 个{ObjectName}中移除此标签。{(inModData > 0 ? $\"另有 {inModData} 个{ObjectName}的{GlobalTagName}已包含此标签，将保持原样。\" : string.Empty)}\"", 1],
+    ["$\"This tag is already present in the {GlobalTagName}s of all selected mods.\"", "$\"这个标签已经存在于所有选定模组的{GlobalTagName}s中。\"", 1],
+    ["\"This tag is already present in the other set of tags.\"u8", "\"此标签已存在于其他标签集中。\"u8", 1]
+  ],
+  "Luna/Luna/Services/SupportInfoProvider.cs": [
+    ["\"Plugin Version\"", "\"插件版本\"", 1],
+    ["\"(LOAD FAILURE)\"", "\"（加载失败）\"", 1],
+    ["\"Commit Hash\"", "\"提交哈希值\"", 1],
+    ["\"Load Reason\"", "\"加载原因\"", 1],
+    ["$\"{PluginLoader.PluginInterface.Reason} at {PluginLoader.PluginInterface.LoadTimeUTC:g} ({PluginLoader.PluginInterface.LoadTimeDelta:g})\"", "$\"位于 {PluginLoader.PluginInterface.Reason} 的 {PluginLoader.PluginInterface.LoadTimeUTC:g}（位于 {PluginLoader.PluginInterface.LoadTimeDelta:g}）\"", 1],
+    ["\"Operating System\"", "\"操作系统\"", 1],
+    ["\"Locale Environment Variables\"", "\"本地环境变量\"", 1],
+    ["$\"{plugin.Version} (IPC)\"", "$\"{plugin.Version}（IPC 接口）\"", 1],
+    ["\" (Disabled)\"", "\"（残疾人士）\"", 1]
+  ],
+  "Luna/Luna/Utility/DebugHelpers/IconButtonTest.cs": [
+    ["\"ImSharp Icon.LabeledButton Demo/Test\"u8", "\"ImSharp Icon.LabeledButton 演示/测试\"u8", 1],
+    ["\"All of these buttons are dummies that do not execute any actual action.\"u8", "\"所有这些按钮都是虚设按钮，实际上并不会执行任何操作。\"u8", 1],
+    ["$\"Last clicked button: {_buttonTestLastClicked}\"", "$\"最后一个被点击的按钮：{_buttonTestLastClicked}\"", 1],
+    ["\"Row 100\"u8", "\"第100行\"u8", 1],
+    ["\"Save\"u8", "\"保存\"u8", 2],
+    ["\"Save As\"u8", "\"另存为\"u8", 1],
+    ["\"More options for saving\"u8", "\"有更多的方式来保存文件。\"u8", 2],
+    ["\"Row 200\"u8", "\"行200\"u8", 1],
+    ["\"To Beginning\"u8", "\"移至开头\"u8", 1],
+    ["\"Previous\"u8", "\"上一项\"u8", 1],
+    ["\"Next\"u8", "\"下一项\"u8", 1],
+    ["\"To End\"u8", "\"移至末尾\"u8", 1],
+    ["\"Row 300\"u8", "\"第300行\"u8", 1],
+    ["\"Move to the previous track.\"u8", "\"切换到之前的曲目。\"u8", 1],
+    ["\"Move to the next track.\"u8", "\"切换到下一首曲目。\"u8", 1],
+    ["\"Eject\"u8", "\"弹出\"u8", 1],
+    ["\"Row 400\"u8", "\"第400行\"u8", 1],
+    ["\"True\"u8", "\"是\"u8", 1],
+    ["\"Row 500\"u8", "\"第500行\"u8", 1]
+  ],
+  "Luna/Luna/Utility/ModifierHelper.cs": [
+    ["$\"Hold {Name} while clicking to \"", "$\"按住 {Name} 键并点击以\"", 1]
+  ],
+  "Luna/Luna/Widgets/Changelog.cs": [
+    ["\"Show New Changelogs (Recommended)\"u8", "\"显示新更新日志 (推荐)\"u8", 1],
+    ["\"Only Show Important Changelogs\"u8", "\"仅显示重要更新日志\"u8", 1],
+    ["\"Never Show Changelogs (Dangerous)\"u8", "\"永不显示更新日志 (危险)\"u8", 1],
+    ["\"Understood\"u8", "\"已了解\"u8", 1],
+    ["\" notes, Update <t:\"", "\"备注，更新时间：<t:\"", 1]
+  ],
+  "Luna/Luna/Widgets/FilterComboColors.cs": [
+    ["\"None\"u8", "\"无\"u8", 1]
+  ],
+  "Luna/Luna/Widgets/InputPopup.cs": [
+    ["\"Enter New Name...\"u8", "\"输入新名称...\"u8", 2]
+  ],
+  "Luna/Luna/Widgets/KeySelectors.cs": [
+    ["\"Unknown\"u8", "\"未知\"u8", 1],
+    ["\"Additional Modifier\"u8", "\"额外组合键\"u8", 2],
+    ["\"Set another optional modifier key to be used in conjunction with the first modifier.\"u8", "\"设置另一个可选的组合键，与第一个组合键一起使用以触发组合键。\"u8", 1],
+    ["\"Modifier\"u8", "\"组合键\"u8", 1],
+    ["\"Set an optional modifier key to be used in conjunction with the selected hotkey.\"u8", "\"设置一个可选的组合键，与选定的热键一起使用以触发组合键。\"u8", 1],
+    ["\"Set another optional modifier key to be used in conjunction with the selected hotkey and the first modifier.\"u8", "\"设置另一个可选的组合键，与选定的热键和第一个组合键一起使用。\"u8", 1]
+  ],
+  "Luna/Luna/Widgets/SetButtons.cs": [
+    ["$\"Hold {LunaStyle.Modifier.Misclick} and right-click to delete.\"", "$\"按住 {LunaStyle.Modifier.Misclick} 并单击右键以删除。\"", 2],
+    ["$\"Hold {LunaStyle.Modifier.Destructive} and click to delete all {itemsDescription}.\"", "$\"按住 {LunaStyle.Modifier.Destructive} 并单击以删除所有 {itemsDescription}。\"", 2],
+    ["$\"Add {itemsDescription}\"", "$\"添加 {itemsDescription}\"", 2],
+    ["\"All\"u8", "\"全部\"u8", 2],
+    ["$\"Hold {LunaStyle.Modifier.Destructive} and click to add all {itemsDescription}.\"", "$\"按住 {LunaStyle.Modifier.Destructive} 并单击以添加所有 {itemsDescription}。\"", 2],
+    ["$\"Hold {LunaStyle.Modifier.Destructive} and click to {((value & universe) == universe ? \"delete\" : \"add\")} all {itemsDescription}.\"", "$\"按住 {LunaStyle.Modifier.Destructive} 并点击，即可{((value & universe) == universe ? \"移除\" : \"添加\")}所有{itemsDescription}。\"", 1],
+    ["$\"Hold {LunaStyle.Modifier.Destructive} and click to {(nonMemberCount is 0 ? \"delete\" : \"add\")} all {itemsDescription}.\"", "$\"按住 {LunaStyle.Modifier.Destructive} 并点击，即可{(nonMemberCount is 0 ? \"移除\" : \"添加\")}所有{itemsDescription}。\"", 1]
+  ],
+  "Luna/Luna/Widgets/SupportButton.cs": [
+    ["\"Join Discord for Support\"u8", "\"加入 Discord 服务器以获取支持\"u8", 1],
+    ["$\"Open {address}\"", "$\"访问 {address}\"", 1],
+    ["\"Beginner's Guides\"u8", "\"新手指南\"u8", 1],
+    ["\"Open https://reniguide.carrd.co/\\nImage and text based guides for most functionality of Penumbra made by Serenity.\\n\"u8", "\"打开 https://reniguide.carrd.co/\\nSerenity 制作的 Penumbra 图文指南，涵盖大部分功能。\\n\"u8", 1],
+    ["\"Not directly affiliated and potentially, but not usually out of date.\"u8", "\"非官方指南，但通常不会过时。\"u8", 1],
+    ["$\"Could not open the link to {address} in external browser\"", "$\"无法在外部浏览器中打开链接 {address}。\"", 1],
+    ["\"Any donations made are entirely voluntary and will not yield any preferential treatment or benefits beyond making Otter happy.\"", "\"所有捐赠都是完全自愿的，不会获得任何优先待遇或特殊福利，只是让Otter开心。\"", 1],
+    ["$\"Open Ottermandias' Ko-Fi at {KofiAddress} in your browser.\\n\\n{Happiness}\"", "$\"在浏览器中打开 Ottermandias 的 Ko-Fi 页面 {KofiAddress}。\\n\\n{Happiness}\"", 1],
+    ["$\"Open Ottermandias' Patreon at {PatreonAddress} in your browser.\\n\\n{Happiness}\"", "$\"在浏览器中打开 Ottermandias 的 Patreon 页面 {PatreonAddress}。\\n\\n{Happiness}\"", 1],
+    ["$\"Could not open {name} link at {address} in external browser\"", "$\"无法在外部浏览器中打开位于{name}的{address}链接\"", 1]
+  ],
+  "Luna/Luna/Widgets/TagButtons.cs": [
+    ["\"Hold control and right-click to delete.\"u8", "\"按住 Ctrl 键并右键点击以删除。\"u8", 1],
+    ["\"Add Tag...\"u8", "\"添加标签...\"u8", 1]
+  ],
+  "Luna/Luna/Widgets/Tutorial.cs": [
+    ["\"Tutorial\"u8", "\"教程\"u8", 1],
+    ["\"Go to next tutorial step.\"u8", "\"前往下一步教程。\"u8", 1],
+    ["\"Finish\"u8", "\"完成\"u8", 1],
+    ["\"Next\"u8", "\"下一项\"u8", 1],
+    ["\"Skip Tutorial\"u8", "\"跳过教程\"u8", 1],
+    ["\"Skip all current tutorial entries, but show any new ones added later.\"u8", "\"跳过当前所有教程，之后新增的仍会显示。\"u8", 1],
+    ["\"Disable Tutorial\"u8", "\"关闭教程\"u8", 1],
+    ["\"Disable all tutorial entries.\"u8", "\"关闭所有教程。\"u8", 1]
+  ]
+}
