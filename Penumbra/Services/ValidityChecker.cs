@@ -29,8 +29,8 @@ public class ValidityChecker : IService
 
     public string GetMainWindowLabel()
         => Version.Length is 0
-            ? "Penumbra###PenumbraConfigWindow"
-            : $"Penumbra v{Version}###PenumbraConfigWindow";
+            ? "Penumbra-CN###PenumbraConfigWindow"
+            : $"Penumbra-CN v{Version}###PenumbraConfigWindow";
 
     public ValidityChecker(IDalamudPluginInterface pi)
     {

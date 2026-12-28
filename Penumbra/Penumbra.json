@@ -1,16 +1,19 @@
 {
     "Author": "Ottermandias, Nylfae, Adam, Wintermute",
     "Name": "Penumbra",
-    "Punchline": "Runtime mod loader and manager.",
-    "Description": "Runtime mod loader and manager.",
+    "Punchline": "实时加载与管理模组，支持按角色分配合集。",
+    "Description": "Penumbra 简体中文版，由 Endfish 维护。沿用上游插件身份。请先停用其他 Penumbra 版本，再加载本插件。",
     "InternalName": "Penumbra",
-    "AssemblyVersion": "9.0.0.1",
-    "RepoUrl": "https://github.com/xivdev/Penumbra",
+    "AssemblyVersion": "1.7.2.1",
+    "RepoUrl": "https://github.com/endfish/Penumbra-CN",
     "ApplicableVersion": "any",
-    "Tags": [ "modding" ],
+    "Tags": [
+        "modding"
+    ],
     "DalamudApiLevel": 15,
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
-    "IconUrl": "https://raw.githubusercontent.com/xivdev/Penumbra/master/images/icon.png"
+    "IconUrl": "https://raw.githubusercontent.com/xivdev/Penumbra/master/images/icon.png",
+    "NameLoc": "Penumbra-CN"
 }
