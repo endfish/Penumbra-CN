@@ -41,6 +41,7 @@ foreach (var source in File.ReadLines(Path.Combine(dir, "sources.txt")).Distinct
 
     count += changes.Count;
     var result = SourceText.From(text).WithChanges(changes.OrderBy(c => c.Span.Start)).ToString();
+    result = Compatibility.Apply(path, result);
     var target = Path.Combine(dir, path);
     Directory.CreateDirectory(Path.GetDirectoryName(target)!);
     if (!File.Exists(target) || File.ReadAllText(target) != result)
