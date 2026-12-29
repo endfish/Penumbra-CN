@@ -3349,7 +3349,7 @@
   ],
   "Penumbra/UI/MainWindow/MainWindow.cs": [
     ["$\"You are loading a release version of Penumbra from the repository \\\"{_pluginInterface.SourceRepository}\\\" instead of the official repository.\\n\"", "$\"当前正式版来自未识别的仓库「{_pluginInterface.SourceRepository}」。\\n\"", 1],
-    ["$\"Please use the official repository at {ValidityChecker.Repository} or the suite repository at {ValidityChecker.SeaOfStars}.\\n\\n\"", "$\"请核对安装来源。上游仓库为 {ValidityChecker.Repository} 和 {ValidityChecker.SeaOfStars}。\\n\\n\"", 1],
+    ["$\"Install Penumbra-CN from {ValidityChecker.Endfish}.\\nThe upstream repositories are {ValidityChecker.Repository} and {ValidityChecker.SeaOfStars}.\\n\\n\"", "$\"请从以下插件源安装 Penumbra-CN。\\n{ValidityChecker.Endfish}\\n\\n上游插件源为 {ValidityChecker.Repository} 和 {ValidityChecker.SeaOfStars}。\\n\\n\"", 1],
     ["\"If you are developing for Penumbra and see this, you should compile your version in debug mode to avoid it.\"", "\"如果你正在进行Penumbra的开发并看到这条信息，请在编译器切换到Debug模式避免出现这个情况。\"", 2],
     ["$\"You are loading a release version of Penumbra from \\\"{_pluginInterface.AssemblyLocation.Directory?.FullName ?? \"Unknown\"}\\\" instead of the installedPlugins directory.\\n\\n\"", "$\"正在从「{_pluginInterface.AssemblyLocation.Directory?.FullName ?? \"未知\"}」加载正式版，所在目录不属于 installedPlugins。\\n\\n\"", 1],
     ["\"You should not install Penumbra manually, but rather add the plugin repository under settings and then install it via the plugin installer.\\n\\n\"", "\"你不应该手动从本地安装Penumbra，而应该在 \\\"卫月设置-测试版-自定义插件仓库\\\" 下添加仓库地址后，在\\\"插件中心\\\"进行安装。\\n\\n\"", 1],
