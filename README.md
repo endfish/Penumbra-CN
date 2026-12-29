@@ -1,6 +1,6 @@
 # Penumbra-CN
 
-适用于《最终幻想 XIV》国服的 Penumbra 简体中文开发版，基于 [xivdev/Penumbra 1.7.2.1](https://github.com/xivdev/Penumbra/tree/1.7.2.1)，面向 Dalamud API 15。保留上游的模组管理、配置格式、命令和 IPC。本仓库维护源码，正式分发另行管理。
+适用于《最终幻想 XIV》国服的 Penumbra 简体中文版，基于 [xivdev/Penumbra 1.7.2.1](https://github.com/xivdev/Penumbra/tree/1.7.2.1)，面向 Dalamud API 15。保留上游的模组管理、配置格式、命令和 IPC。正式版请从 [Endfish 插件源](https://github.com/endfish/DalamudPlugins) 安装。切换前请先备份配置并停用原版、其他汉化版和开发版。
 
 ## 切换到开发版
 

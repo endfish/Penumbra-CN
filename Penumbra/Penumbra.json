@@ -1,6 +1,7 @@
 {
     "Author": "Ottermandias, Nylfae, Adam, Wintermute",
     "Name": "Penumbra",
+    "Changelog": "本分支首次正式发布。支持国服角色与服务器识别，沿用原有模组目录、合集、角色分配和 IPC。可配合 Brio-CN 与 Glamourer-CN 从受影响装备列表换装。",
     "Punchline": "实时加载与管理模组，支持按角色分配合集。",
     "Description": "Penumbra 简体中文版，由 Endfish 维护。沿用上游插件身份。请先停用其他 Penumbra 版本，再加载本插件。",
     "InternalName": "Penumbra",
